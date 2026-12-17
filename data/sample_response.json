@@ -1,7 +1,7 @@
 [
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "DJ Standard",
@@ -10,7 +10,7 @@
   },
   "price": {
    "currency": "GBP",
-   "amount": "19.00"
+   "amount": "20.00"
   },
   "site": {
    "id": 36,
@@ -22,137 +22,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-11T20:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
+    "time": "2027-01-11T21:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T22:00:00+00:00",
+    "time": "2027-01-11T22:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -187,14 +187,14 @@
     "name": "DJ"
    },
    "required_verification_level": 2,
+   "tier": "Standard",
+   "equipment_summary": {
+    "en": "2-deck Pioneer setup"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul>",
     "en": "<div><ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul></div>",
     "es": "<ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul>"
-   },
-   "tier": "Standard",
-   "equipment_summary": {
-    "en": "2-deck Pioneer setup"
    },
    "best_for": {
     "en": "Beginners and solo mixing sessions"
@@ -202,7 +202,7 @@
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "19.00"
+   "amount": "20.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -210,12 +210,12 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "19.00"
+   "amount": "20.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "DJ Pro",
@@ -236,137 +236,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-11T20:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
+    "time": "2027-01-11T21:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T22:00:00+00:00",
+    "time": "2027-01-11T22:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -401,13 +401,13 @@
     "name": "DJ"
    },
    "required_verification_level": 2,
+   "tier": "Pro",
+   "equipment_summary": null,
    "excluded_equipment": {
     "de": "<ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul>",
     "en": "<div><ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul></div>",
     "es": "<ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul>"
    },
-   "tier": "Pro",
-   "equipment_summary": null,
    "best_for": null
   },
   "first_hour_price": {
@@ -425,7 +425,7 @@
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "DJ Standard",
@@ -434,7 +434,7 @@
   },
   "price": {
    "currency": "GBP",
-   "amount": "19.00"
+   "amount": "20.00"
   },
   "site": {
    "id": 36,
@@ -446,137 +446,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-11T20:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
+    "time": "2027-01-11T21:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T22:00:00+00:00",
+    "time": "2027-01-11T22:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -611,14 +611,14 @@
     "name": "DJ"
    },
    "required_verification_level": 2,
+   "tier": "Standard",
+   "equipment_summary": {
+    "en": "2-deck Pioneer setup"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul>",
     "en": "<div><ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul></div>",
     "es": "<ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul>"
-   },
-   "tier": "Standard",
-   "equipment_summary": {
-    "en": "2-deck Pioneer setup"
    },
    "best_for": {
     "en": "Beginners and solo mixing sessions"
@@ -626,7 +626,7 @@
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "19.00"
+   "amount": "20.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -634,12 +634,12 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "19.00"
+   "amount": "20.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "DJ Standard",
@@ -648,7 +648,7 @@
   },
   "price": {
    "currency": "GBP",
-   "amount": "19.00"
+   "amount": "20.00"
   },
   "site": {
    "id": 36,
@@ -660,137 +660,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-11T20:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
+    "time": "2027-01-11T21:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T22:00:00+00:00",
+    "time": "2027-01-11T22:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -803,7 +803,12 @@
    "capture_status": true,
    "pricing_summary": null,
    "recommended_occupancy": null,
-   "maintenance_reason": null,
+   "maintenance_reason": {
+    "reason": "ac_unavailable",
+    "description": "This studio’s A/C is is currently unavailable or is scheduled for maintenance, and may be unavailable during your booking.",
+    "banner_id": 1,
+    "join_record_id": 897
+   },
    "promo_reason": {
     "reason": "Promo",
     "description": "15% OFF 3 HRS / 25% OFF 4+ HRS",
@@ -825,14 +830,14 @@
     "name": "DJ"
    },
    "required_verification_level": 2,
+   "tier": "Standard",
+   "equipment_summary": {
+    "en": "2-deck Pioneer setup"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul>",
     "en": "<div><ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul></div>",
     "es": "<ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul>"
-   },
-   "tier": "Standard",
-   "equipment_summary": {
-    "en": "2-deck Pioneer setup"
    },
    "best_for": {
     "en": "Beginners and solo mixing sessions"
@@ -840,7 +845,7 @@
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "19.00"
+   "amount": "20.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -848,12 +853,12 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "19.00"
+   "amount": "20.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "DJ Standard",
@@ -862,7 +867,7 @@
   },
   "price": {
    "currency": "GBP",
-   "amount": "19.00"
+   "amount": "20.00"
   },
   "site": {
    "id": 36,
@@ -874,137 +879,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-11T20:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
+    "time": "2027-01-11T21:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T22:00:00+00:00",
+    "time": "2027-01-11T22:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -1039,14 +1044,14 @@
     "name": "DJ"
    },
    "required_verification_level": 2,
+   "tier": "Standard",
+   "equipment_summary": {
+    "en": "2-deck Pioneer setup"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul>",
     "en": "<div><ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul></div>",
     "es": "<ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul>"
-   },
-   "tier": "Standard",
-   "equipment_summary": {
-    "en": "2-deck Pioneer setup"
    },
    "best_for": {
     "en": "Beginners and solo mixing sessions"
@@ -1054,7 +1059,7 @@
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "19.00"
+   "amount": "20.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -1062,12 +1067,12 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "19.00"
+   "amount": "20.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "DJ Pro",
@@ -1088,137 +1093,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-11T20:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
+    "time": "2027-01-11T21:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T22:00:00+00:00",
+    "time": "2027-01-11T22:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -1253,13 +1258,13 @@
     "name": "DJ"
    },
    "required_verification_level": 2,
+   "tier": "Pro",
+   "equipment_summary": null,
    "excluded_equipment": {
     "de": "<ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul>",
     "en": "<div><ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul></div>",
     "es": "<ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul>"
    },
-   "tier": "Pro",
-   "equipment_summary": null,
    "best_for": null
   },
   "first_hour_price": {
@@ -1277,7 +1282,7 @@
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "DJ Standard",
@@ -1286,7 +1291,7 @@
   },
   "price": {
    "currency": "GBP",
-   "amount": "19.00"
+   "amount": "20.00"
   },
   "site": {
    "id": 36,
@@ -1298,137 +1303,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-11T20:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
+    "time": "2027-01-11T21:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T22:00:00+00:00",
+    "time": "2027-01-11T22:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -1441,7 +1446,12 @@
    "capture_status": true,
    "pricing_summary": null,
    "recommended_occupancy": null,
-   "maintenance_reason": null,
+   "maintenance_reason": {
+    "reason": "ac_unavailable",
+    "description": "This studio’s A/C is is currently unavailable or is scheduled for maintenance, and may be unavailable during your booking.",
+    "banner_id": 1,
+    "join_record_id": 896
+   },
    "promo_reason": {
     "reason": "Promo",
     "description": "15% OFF 3 HRS / 25% OFF 4+ HRS",
@@ -1463,14 +1473,14 @@
     "name": "DJ"
    },
    "required_verification_level": 2,
+   "tier": "Standard",
+   "equipment_summary": {
+    "en": "2-deck Pioneer setup"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul>",
     "en": "<div><ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul></div>",
     "es": "<ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul>"
-   },
-   "tier": "Standard",
-   "equipment_summary": {
-    "en": "2-deck Pioneer setup"
    },
    "best_for": {
     "en": "Beginners and solo mixing sessions"
@@ -1478,7 +1488,7 @@
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "19.00"
+   "amount": "20.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -1486,12 +1496,12 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "19.00"
+   "amount": "20.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "DJ Standard",
@@ -1500,7 +1510,7 @@
   },
   "price": {
    "currency": "GBP",
-   "amount": "19.00"
+   "amount": "20.00"
   },
   "site": {
    "id": 36,
@@ -1512,137 +1522,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-11T20:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
+    "time": "2027-01-11T21:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T22:00:00+00:00",
+    "time": "2027-01-11T22:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -1677,14 +1687,14 @@
     "name": "DJ"
    },
    "required_verification_level": 2,
+   "tier": "Standard",
+   "equipment_summary": {
+    "en": "2-deck Pioneer setup"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul>",
     "en": "<div><ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul></div>",
     "es": "<ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul>"
-   },
-   "tier": "Standard",
-   "equipment_summary": {
-    "en": "2-deck Pioneer setup"
    },
    "best_for": {
     "en": "Beginners and solo mixing sessions"
@@ -1692,7 +1702,7 @@
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "19.00"
+   "amount": "20.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -1700,12 +1710,12 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "19.00"
+   "amount": "20.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "DJ Standard",
@@ -1714,7 +1724,7 @@
   },
   "price": {
    "currency": "GBP",
-   "amount": "19.00"
+   "amount": "20.00"
   },
   "site": {
    "id": 36,
@@ -1726,137 +1736,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-11T20:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
+    "time": "2027-01-11T21:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T22:00:00+00:00",
+    "time": "2027-01-11T22:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -1891,14 +1901,14 @@
     "name": "DJ"
    },
    "required_verification_level": 2,
+   "tier": "Standard",
+   "equipment_summary": {
+    "en": "2-deck Pioneer setup"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul>",
     "en": "<div><ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul></div>",
     "es": "<ul><li>Headphones + 1/4 inch adaptor</li><li>USB A-B cables + USB hub</li><li>Microphone + XLR (for MCs)</li></ul>"
-   },
-   "tier": "Standard",
-   "equipment_summary": {
-    "en": "2-deck Pioneer setup"
    },
    "best_for": {
     "en": "Beginners and solo mixing sessions"
@@ -1906,7 +1916,7 @@
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "19.00"
+   "amount": "20.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -1914,21 +1924,21 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "19.00"
+   "amount": "20.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
-   "de": "Probe Pro",
-   "en": "Rehearsal Pro",
-   "es": "Ensayo Pro"
+   "de": "Piano Grand",
+   "en": "Piano Grand",
+   "es": "Piano Grand"
   },
   "price": {
    "currency": "GBP",
-   "amount": "12.00"
+   "amount": "17.00"
   },
   "site": {
    "id": 36,
@@ -1940,137 +1950,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T08:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T09:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T10:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T11:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T12:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T13:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T14:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T15:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T16:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T17:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T18:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T19:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T20:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T21:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T22:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T11:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T12:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T13:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T14:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T15:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T16:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T17:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T18:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T19:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T20:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T21:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T22:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T23:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T00:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T01:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -2078,11 +2088,11 @@
   "studio": {
    "id": 802,
    "name": "Studio 16",
-   "default_image_url": "https://kraken-files-prod.s3.eu-west-1.amazonaws.com/studio_images/c995733f-ddf4-40c5-91e4-3aefb18f8a7e_medium.jpg",
+   "default_image_url": "https://kraken-files-prod.s3.eu-west-1.amazonaws.com/studio_images/4dce471c-ad84-4d6a-8e57-274e8bcd0e84_medium.jpg",
    "capacity": 12,
    "capture_status": null,
    "pricing_summary": null,
-   "recommended_occupancy": null,
+   "recommended_occupancy": 9,
    "maintenance_reason": null,
    "promo_reason": {
     "reason": "Promo",
@@ -2092,35 +2102,39 @@
    }
   },
   "studio_type": {
-   "id": 3,
-   "name": "Rehearsal Pro",
-   "position": 4,
+   "id": 180,
+   "name": "Piano Grand",
+   "position": 0,
    "description": {
-    "de": "<li>Geeignet für mittelgroße und große Gruppen</li><li>Beinhaltet die komplette Proberaum-Ausstattung</li>",
-    "en": "<div><div>Space for a large group practice.</div><div>Includes drumkit + cymbals, and bass and guitar amps.</div></div>",
-    "es": "<li>Un espacio para grupos medianos o grandes.</li><li>Cuenta con todo el equipo necesario para los ensayos.</li>"
+    "de": "<span style=\"color: rgb(29, 28, 29);\">Fully acoustic rehearsal room with Yamaha C3 piano, chairs and music stands. For pianists, ensembles, orchestral players, acoustic rehearsal and writing sessions without distraction.</span>",
+    "en": "<span style=\"color: rgb(29, 28, 29);\">Fully acoustic rehearsal room with Yamaha C3 piano, chairs and music stands. For pianists, ensembles, orchestral players, acoustic rehearsal and writing sessions without distraction.</span>",
+    "es": "<span style=\"color: rgb(29, 28, 29);\">Fully acoustic rehearsal room with Yamaha C3 piano, chairs and music stands. For pianists, ensembles, orchestral players, acoustic rehearsal and writing sessions without distraction.</span>"
    },
    "studio_supertype": {
     "id": 1,
     "name": "Rehearsal"
    },
    "required_verification_level": 2,
-   "excluded_equipment": {
-    "de": "<ul><li>Hi-hat clutch (Recommended)</li></ul>",
-    "en": "<ul><li>Hi-hat clutch (Recommended)</li></ul>",
-    "es": "<ul><li>Hi-hat clutch (Recommended)</li></ul>"
-   },
-   "tier": "Pro",
+   "tier": "Piano",
    "equipment_summary": {
-    "en": "Drumkit (with cymbals), bass and guitar amps"
+    "de": "Yamaha C3 Piano, Orchestral Chairs and Stands",
+    "en": "Yamaha C3 Piano, Orchestral Chairs and Stands",
+    "es": "Yamaha C3 Piano, Orchestral Chairs and Stands"
+   },
+   "excluded_equipment": {
+    "de": "<ul data-list-tree=\"true\" data-indent=\"0\" data-border=\"0\" style=\"color: rgb(29, 28, 29); margin: 4px 0px 4px 24px; padding: 0px; list-style-position: outside;\"><li style=\"margin: 2px 0px; padding: 0px;\">Your instrument</li><li style=\"margin: 2px 0px; padding: 0px;\">Music or charts</li></ul>",
+    "en": "<ul data-list-tree=\"true\" data-indent=\"0\" data-border=\"0\" style=\"color: rgb(29, 28, 29); margin: 4px 0px 4px 24px; padding: 0px; list-style-position: outside;\"><li style=\"margin: 2px 0px; padding: 0px;\">Your instrument</li><li style=\"margin: 2px 0px; padding: 0px;\">Music or charts</li></ul>",
+    "es": "<ul data-list-tree=\"true\" data-indent=\"0\" data-border=\"0\" style=\"color: rgb(29, 28, 29); margin: 4px 0px 4px 24px; padding: 0px; list-style-position: outside;\"><li style=\"margin: 2px 0px; padding: 0px;\">Your instrument</li><li style=\"margin: 2px 0px; padding: 0px;\">Music or charts</li></ul>"
    },
    "best_for": {
-    "en": "Large group practice"
+    "de": "Pianists and Acoustic Ensembles ",
+    "en": "Pianists and Acoustic Ensembles ",
+    "es": "Pianists and Acoustic Ensembles "
    }
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "12.00"
+   "amount": "17.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -2128,12 +2142,12 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "12.00"
+   "amount": "17.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "Aufnahme Pro",
@@ -2154,137 +2168,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-11T20:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
+    "time": "2027-01-11T21:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T22:00:00+00:00",
+    "time": "2027-01-11T22:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -2319,14 +2333,14 @@
     "name": "Recording"
    },
    "required_verification_level": 2,
+   "tier": "Pro",
+   "equipment_summary": {
+    "en": "All Standard studio equipment, plus a curtained vocal booth"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Laptop, Mouse + Keyboard</li><li>USB-C/ USB-A cables</li><li>1/4 inch headphone adaptor</li></ul>",
     "en": "<div><ul><li>Laptop, Mouse + Keyboard</li><li>USB-C/ USB-A cables</li><li>1/4 inch headphone adaptor</li></ul></div>",
     "es": "<ul><li>Laptop, Mouse + Keyboard</li><li>USB-C/ USB-A cables</li><li>1/4 inch headphone adaptor</li></ul>"
-   },
-   "tier": "Pro",
-   "equipment_summary": {
-    "en": "All Standard studio equipment, plus a curtained vocal booth"
    },
    "best_for": {
     "en": "Producers, songwriters and vocalists"
@@ -2347,7 +2361,7 @@
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "Probe Standard",
@@ -2356,7 +2370,7 @@
   },
   "price": {
    "currency": "GBP",
-   "amount": "10.00"
+   "amount": "13.00"
   },
   "site": {
    "id": 36,
@@ -2368,137 +2382,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T20:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T21:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T22:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-11T20:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-11T21:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-11T22:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T23:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-12T00:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-12T01:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -2533,14 +2547,14 @@
     "name": "Rehearsal"
    },
    "required_verification_level": 2,
+   "tier": "Standard",
+   "equipment_summary": {
+    "en": "Drumkit (no cymbals), bass and guitar amps"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Cymbals</li><li>Hi-hat clutch (Recommended)</li></ul>",
     "en": "<div><ul><li>Cymbals</li><li>Hi-hat clutch (Recommended)</li></ul></div>",
     "es": "<ul><li>Cymbals</li><li>Hi-hat clutch (Recommended)</li></ul>"
-   },
-   "tier": "Standard",
-   "equipment_summary": {
-    "en": "Drumkit (no cymbals), bass and guitar amps"
    },
    "best_for": {
     "en": "Small group practice"
@@ -2548,7 +2562,7 @@
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "10.00"
+   "amount": "13.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -2556,12 +2570,12 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "10.00"
+   "amount": "13.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "PROBE LITE",
@@ -2570,7 +2584,7 @@
   },
   "price": {
    "currency": "GBP",
-   "amount": "9.00"
+   "amount": "12.00"
   },
   "site": {
    "id": 36,
@@ -2582,137 +2596,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T10:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T11:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T17:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T18:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T19:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T20:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T21:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T22:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T22:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T23:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T00:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T01:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -2747,14 +2761,14 @@
     "name": "Rehearsal"
    },
    "required_verification_level": 2,
+   "tier": "Lite",
+   "equipment_summary": {
+    "en": "Drumkit + cymbals, PA system, no amps"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Guitar and bass amps</li><li>Hi-hat clutch (Recommended)</li></ul>",
     "en": "<div><ul><li>Guitar and bass amps</li><li>Hi-hat clutch (Recommended)</li></ul></div>",
     "es": "<ul><li>Guitar and bass amps</li><li>Hi-hat clutch (Recommended)</li></ul>"
-   },
-   "tier": "Lite",
-   "equipment_summary": {
-    "en": "Drumkit + cymbals, PA system, no amps"
    },
    "best_for": {
     "en": "Solo or duo practice"
@@ -2762,7 +2776,7 @@
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "9.00"
+   "amount": "12.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -2770,12 +2784,12 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "9.00"
+   "amount": "12.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "Probe Standard",
@@ -2784,7 +2798,7 @@
   },
   "price": {
    "currency": "GBP",
-   "amount": "10.00"
+   "amount": "13.00"
   },
   "site": {
    "id": 36,
@@ -2796,137 +2810,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-11T20:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
+    "time": "2027-01-11T21:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T22:00:00+00:00",
+    "time": "2027-01-11T22:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -2961,14 +2975,14 @@
     "name": "Rehearsal"
    },
    "required_verification_level": 2,
+   "tier": "Standard",
+   "equipment_summary": {
+    "en": "Drumkit (no cymbals), bass and guitar amps"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Cymbals</li><li>Hi-hat clutch (Recommended)</li></ul>",
     "en": "<div><ul><li>Cymbals</li><li>Hi-hat clutch (Recommended)</li></ul></div>",
     "es": "<ul><li>Cymbals</li><li>Hi-hat clutch (Recommended)</li></ul>"
-   },
-   "tier": "Standard",
-   "equipment_summary": {
-    "en": "Drumkit (no cymbals), bass and guitar amps"
    },
    "best_for": {
     "en": "Small group practice"
@@ -2976,7 +2990,7 @@
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "10.00"
+   "amount": "13.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -2984,422 +2998,12 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "10.00"
+   "amount": "13.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
-  "duration": 1,
-  "display_name": {
-   "de": "DJ Lite",
-   "en": "DJ Lite",
-   "es": "DJ Lite"
-  },
-  "price": {
-   "currency": "GBP",
-   "amount": "18.00"
-  },
-  "site": {
-   "id": 36,
-   "name": "London, Camden",
-   "currency": "GBP",
-   "iso_country": "GB",
-   "deck_slug": "london-camden",
-   "has_capture": true
-  },
-  "slots": [
-   {
-    "time": "2026-12-02T00:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T01:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T02:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T03:00:00+00:00",
-    "selected": true,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T04:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T05:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T06:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T07:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T08:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T09:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T10:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T11:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T12:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T13:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T14:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T15:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T16:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T17:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T18:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T19:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T20:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T21:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T22:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T23:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T00:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T01:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T02:00:00+00:00",
-    "selected": false,
-    "available": false
-   }
-  ],
-  "studio": {
-   "id": 815,
-   "name": "Studio 5",
-   "default_image_url": "https://kraken-files-prod.s3.eu-west-1.amazonaws.com/studio_images/5f7a8811-d368-4ffc-8dec-3b709bc6959f_medium.jpg",
-   "capacity": 5,
-   "capture_status": null,
-   "pricing_summary": null,
-   "recommended_occupancy": null,
-   "maintenance_reason": null,
-   "promo_reason": {
-    "reason": "Promo",
-    "description": "15% OFF 3 HRS / 25% OFF 4+ HRS",
-    "banner_id": 3,
-    "join_record_id": 368
-   }
-  },
-  "studio_type": {
-   "id": 143,
-   "name": "DJ Lite",
-   "position": 0,
-   "description": {
-    "de": "<ul>\n  <li>Pioneer&nbsp;XDJ-XZ all-in-one DJ system</li><li>Immersive audio with high-quality DI, Adam speakers and subwoofer.</li><li>Premium experience at a lower price, no compromise needed.</li>\n</ul>",
-    "en": "<ul>\n  <li>Pioneer&nbsp;XDJ-XZ all-in-one DJ system</li><li>Immersive audio with high-quality DI, Adam speakers and subwoofer.</li>\n  \n  <li>Premium experience at a lower price, no compromise needed.</li>\n</ul>",
-    "es": "<ul>\n  <li>Pioneer&nbsp;XDJ-XZ all-in-one DJ system</li><li>Immersive audio with high-quality DI, Adam speakers and subwoofer.</li><li>Premium experience at a lower price, no compromise needed.</li>\n</ul>"
-   },
-   "studio_supertype": {
-    "id": 2,
-    "name": "DJ"
-   },
-   "required_verification_level": 2,
-   "excluded_equipment": null,
-   "tier": "Lite",
-   "equipment_summary": {
-    "en": "All-in-one Pioneer DJ system"
-   },
-   "best_for": {
-    "en": "Premium experience at a lower cost"
-   }
-  },
-  "first_hour_price": {
-   "currency": "GBP",
-   "amount": "18.00"
-  },
-  "booking_status": {
-   "reason": "studio_unavailable",
-   "status": false
-  },
-  "booking_only_price": {
-   "currency": "GBP",
-   "amount": "18.00"
-  }
- },
- {
-  "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
-  "duration": 1,
-  "display_name": {
-   "de": "Green Room",
-   "en": "Green Room"
-  },
-  "price": {
-   "currency": "GBP",
-   "amount": "10.00"
-  },
-  "site": {
-   "id": 36,
-   "name": "London, Camden",
-   "currency": "GBP",
-   "iso_country": "GB",
-   "deck_slug": "london-camden",
-   "has_capture": true
-  },
-  "slots": [
-   {
-    "time": "2026-12-02T00:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T01:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T02:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T03:00:00+00:00",
-    "selected": true,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T04:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T05:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T06:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T07:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T08:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T09:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T10:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T11:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T12:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T13:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T14:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T15:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T16:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T17:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T18:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T19:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T20:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T21:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T22:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T23:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T00:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T01:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T02:00:00+00:00",
-    "selected": false,
-    "available": false
-   }
-  ],
-  "studio": {
-   "id": 812,
-   "name": "Studio 37",
-   "default_image_url": "https://kraken-files-prod.s3.eu-west-1.amazonaws.com/studio_images/6c27a099-1555-4313-9ed7-fca0298956b6_medium.jpg",
-   "capacity": 10,
-   "capture_status": null,
-   "pricing_summary": null,
-   "recommended_occupancy": null,
-   "maintenance_reason": null,
-   "promo_reason": null
-  },
-  "studio_type": {
-   "id": 144,
-   "name": "Rehearsal Extra",
-   "position": 6,
-   "description": {
-    "de": "<li><br></li>",
-    "en": "<ul>\n  <li>Space to hang out</li>\n</ul>",
-    "es": "<li><br></li>"
-   },
-   "studio_supertype": {
-    "id": 1,
-    "name": "Rehearsal"
-   },
-   "required_verification_level": 2,
-   "excluded_equipment": null,
-   "tier": "Extra",
-   "equipment_summary": null,
-   "best_for": null
-  },
-  "first_hour_price": {
-   "currency": "GBP",
-   "amount": "10.00"
-  },
-  "booking_status": {
-   "reason": "studio_unavailable",
-   "status": false
-  },
-  "booking_only_price": {
-   "currency": "GBP",
-   "amount": "10.00"
-  }
- },
- {
-  "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "Aufnahme Standard",
@@ -3420,137 +3024,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T19:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T20:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T21:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T22:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T22:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T23:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T00:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T01:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -3585,14 +3189,14 @@
     "name": "Recording"
    },
    "required_verification_level": 2,
+   "tier": "Standard",
+   "equipment_summary": {
+    "en": "Audio interface, midi keyboard, microphone, monitors"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Laptop, Mouse + Keyboard</li><li>USB-C/ USB-A cables</li><li>1/4 inch headphone adaptor</li></ul>",
     "en": "<div><ul><li>Laptop, Mouse + Keyboard</li><li>USB-C/ USB-A cables</li><li>1/4 inch headphone adaptor</li></ul></div>",
     "es": "<ul><li>Laptop, Mouse + Keyboard</li><li>USB-C/ USB-A cables</li><li>1/4 inch headphone adaptor</li></ul>"
-   },
-   "tier": "Standard",
-   "equipment_summary": {
-    "en": "Audio interface, midi keyboard, microphone, monitors"
    },
    "best_for": {
     "en": "Producers and/or songwriters"
@@ -3613,7 +3217,7 @@
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "Aufnahme Pro",
@@ -3634,137 +3238,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-11T20:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
+    "time": "2027-01-11T21:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T22:00:00+00:00",
+    "time": "2027-01-11T22:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -3799,14 +3403,14 @@
     "name": "Recording"
    },
    "required_verification_level": 2,
+   "tier": "Pro",
+   "equipment_summary": {
+    "en": "All Standard studio equipment, plus a curtained vocal booth"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Laptop, Mouse + Keyboard</li><li>USB-C/ USB-A cables</li><li>1/4 inch headphone adaptor</li></ul>",
     "en": "<div><ul><li>Laptop, Mouse + Keyboard</li><li>USB-C/ USB-A cables</li><li>1/4 inch headphone adaptor</li></ul></div>",
     "es": "<ul><li>Laptop, Mouse + Keyboard</li><li>USB-C/ USB-A cables</li><li>1/4 inch headphone adaptor</li></ul>"
-   },
-   "tier": "Pro",
-   "equipment_summary": {
-    "en": "All Standard studio equipment, plus a curtained vocal booth"
    },
    "best_for": {
     "en": "Producers, songwriters and vocalists"
@@ -3827,7 +3431,7 @@
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "Probe Pro",
@@ -3836,7 +3440,7 @@
   },
   "price": {
    "currency": "GBP",
-   "amount": "12.00"
+   "amount": "17.00"
   },
   "site": {
    "id": 36,
@@ -3848,137 +3452,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T20:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T21:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T22:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T22:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T01:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -4013,14 +3617,14 @@
     "name": "Rehearsal"
    },
    "required_verification_level": 2,
+   "tier": "Pro",
+   "equipment_summary": {
+    "en": "Drumkit (with cymbals), bass and guitar amps"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Hi-hat clutch (Recommended)</li></ul>",
     "en": "<ul><li>Hi-hat clutch (Recommended)</li></ul>",
     "es": "<ul><li>Hi-hat clutch (Recommended)</li></ul>"
-   },
-   "tier": "Pro",
-   "equipment_summary": {
-    "en": "Drumkit (with cymbals), bass and guitar amps"
    },
    "best_for": {
     "en": "Large group practice"
@@ -4028,7 +3632,7 @@
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "12.00"
+   "amount": "17.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -4036,12 +3640,12 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "12.00"
+   "amount": "17.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "Probe Pro",
@@ -4050,7 +3654,7 @@
   },
   "price": {
    "currency": "GBP",
-   "amount": "12.00"
+   "amount": "17.00"
   },
   "site": {
    "id": 36,
@@ -4062,137 +3666,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-11T20:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
+    "time": "2027-01-11T21:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T22:00:00+00:00",
+    "time": "2027-01-11T22:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -4227,14 +3831,14 @@
     "name": "Rehearsal"
    },
    "required_verification_level": 2,
+   "tier": "Pro",
+   "equipment_summary": {
+    "en": "Drumkit (with cymbals), bass and guitar amps"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Hi-hat clutch (Recommended)</li></ul>",
     "en": "<ul><li>Hi-hat clutch (Recommended)</li></ul>",
     "es": "<ul><li>Hi-hat clutch (Recommended)</li></ul>"
-   },
-   "tier": "Pro",
-   "equipment_summary": {
-    "en": "Drumkit (with cymbals), bass and guitar amps"
    },
    "best_for": {
     "en": "Large group practice"
@@ -4242,7 +3846,7 @@
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "12.00"
+   "amount": "17.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -4250,12 +3854,12 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "12.00"
+   "amount": "17.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "Podcast Standard",
@@ -4264,7 +3868,7 @@
   },
   "price": {
    "currency": "GBP",
-   "amount": "23.50"
+   "amount": "15.00"
   },
   "site": {
    "id": 36,
@@ -4276,137 +3880,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-11T20:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
+    "time": "2027-01-11T21:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T22:00:00+00:00",
+    "time": "2027-01-11T22:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -4420,7 +4024,12 @@
    "pricing_summary": null,
    "recommended_occupancy": null,
    "maintenance_reason": null,
-   "promo_reason": null
+   "promo_reason": {
+    "reason": "Promo",
+    "description": "£40 FOR 3 HOURS / 15% OFF 4+ HOURS",
+    "banner_id": 3,
+    "join_record_id": 899
+   }
   },
   "studio_type": {
    "id": 18,
@@ -4436,18 +4045,18 @@
     "name": "Podcast"
    },
    "required_verification_level": 2,
-   "excluded_equipment": null,
    "tier": "Standard",
    "equipment_summary": {
     "en": "RØDECaster Pro unit, microphones and studio headphones"
    },
+   "excluded_equipment": null,
    "best_for": {
     "en": "Solos, dial-ins, group discussions or interviews"
    }
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "23.50"
+   "amount": "15.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -4455,12 +4064,12 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "23.50"
+   "amount": "15.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "Aufnahme Lite",
@@ -4481,137 +4090,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-11T20:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
+    "time": "2027-01-11T21:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T22:00:00+00:00",
+    "time": "2027-01-11T22:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -4641,14 +4250,14 @@
     "name": "Recording"
    },
    "required_verification_level": 2,
+   "tier": "Lite",
+   "equipment_summary": {
+    "en": "Audio interface, midi keyboard, microphone, monitors"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Laptop, Mouse + Keyboard</li><li>USB-C/ USB-A cables</li><li>1/4 inch headphone adaptor</li></ul>",
     "en": "<div><ul><li>Laptop, Mouse + Keyboard</li><li>USB-C/ USB-A cables</li><li>1/4 inch headphone adaptor</li></ul></div>",
     "es": "<ul><li>Laptop, Mouse + Keyboard</li><li>USB-C/ USB-A cables</li><li>1/4 inch headphone adaptor</li></ul>"
-   },
-   "tier": "Lite",
-   "equipment_summary": {
-    "en": "Audio interface, midi keyboard, microphone, monitors"
    },
    "best_for": {
     "en": "Space for demo creation and songwriting"
@@ -4669,7 +4278,7 @@
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "Podcast Standard",
@@ -4678,7 +4287,7 @@
   },
   "price": {
    "currency": "GBP",
-   "amount": "23.50"
+   "amount": "15.00"
   },
   "site": {
    "id": 36,
@@ -4690,137 +4299,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T08:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T09:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T10:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T11:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T12:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T13:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T14:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T15:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T16:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T17:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T18:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T19:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T20:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T21:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T22:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T11:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T12:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T13:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T14:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T15:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T16:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T17:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T18:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T19:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T20:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T21:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T22:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T23:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-12T00:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-12T01:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -4834,7 +4443,12 @@
    "pricing_summary": null,
    "recommended_occupancy": null,
    "maintenance_reason": null,
-   "promo_reason": null
+   "promo_reason": {
+    "reason": "Promo",
+    "description": "£40 FOR 3 HOURS / 15% OFF 4+ HOURS",
+    "banner_id": 3,
+    "join_record_id": 901
+   }
   },
   "studio_type": {
    "id": 18,
@@ -4850,18 +4464,18 @@
     "name": "Podcast"
    },
    "required_verification_level": 2,
-   "excluded_equipment": null,
    "tier": "Standard",
    "equipment_summary": {
     "en": "RØDECaster Pro unit, microphones and studio headphones"
    },
+   "excluded_equipment": null,
    "best_for": {
     "en": "Solos, dial-ins, group discussions or interviews"
    }
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "23.50"
+   "amount": "15.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -4869,12 +4483,12 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "23.50"
+   "amount": "15.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "Probe Pro",
@@ -4883,7 +4497,7 @@
   },
   "price": {
    "currency": "GBP",
-   "amount": "12.00"
+   "amount": "17.00"
   },
   "site": {
    "id": 36,
@@ -4895,137 +4509,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-11T20:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
+    "time": "2027-01-11T21:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T22:00:00+00:00",
+    "time": "2027-01-11T22:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -5060,14 +4674,14 @@
     "name": "Rehearsal"
    },
    "required_verification_level": 2,
+   "tier": "Pro",
+   "equipment_summary": {
+    "en": "Drumkit (with cymbals), bass and guitar amps"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Hi-hat clutch (Recommended)</li></ul>",
     "en": "<ul><li>Hi-hat clutch (Recommended)</li></ul>",
     "es": "<ul><li>Hi-hat clutch (Recommended)</li></ul>"
-   },
-   "tier": "Pro",
-   "equipment_summary": {
-    "en": "Drumkit (with cymbals), bass and guitar amps"
    },
    "best_for": {
     "en": "Large group practice"
@@ -5075,7 +4689,7 @@
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "12.00"
+   "amount": "17.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -5083,12 +4697,12 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "12.00"
+   "amount": "17.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "Probe Pro",
@@ -5097,7 +4711,7 @@
   },
   "price": {
    "currency": "GBP",
-   "amount": "12.00"
+   "amount": "17.00"
   },
   "site": {
    "id": 36,
@@ -5109,137 +4723,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T20:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T21:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T22:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T22:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T01:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -5274,14 +4888,14 @@
     "name": "Rehearsal"
    },
    "required_verification_level": 2,
+   "tier": "Pro",
+   "equipment_summary": {
+    "en": "Drumkit (with cymbals), bass and guitar amps"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Hi-hat clutch (Recommended)</li></ul>",
     "en": "<ul><li>Hi-hat clutch (Recommended)</li></ul>",
     "es": "<ul><li>Hi-hat clutch (Recommended)</li></ul>"
-   },
-   "tier": "Pro",
-   "equipment_summary": {
-    "en": "Drumkit (with cymbals), bass and guitar amps"
    },
    "best_for": {
     "en": "Large group practice"
@@ -5289,7 +4903,7 @@
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "12.00"
+   "amount": "17.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -5297,12 +4911,12 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "12.00"
+   "amount": "17.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "PROBE LITE",
@@ -5311,7 +4925,7 @@
   },
   "price": {
    "currency": "GBP",
-   "amount": "9.00"
+   "amount": "12.00"
   },
   "site": {
    "id": 36,
@@ -5323,137 +4937,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-11T20:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
+    "time": "2027-01-11T21:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T22:00:00+00:00",
+    "time": "2027-01-11T22:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -5488,14 +5102,14 @@
     "name": "Rehearsal"
    },
    "required_verification_level": 2,
+   "tier": "Lite",
+   "equipment_summary": {
+    "en": "Drumkit + cymbals, PA system, no amps"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Guitar and bass amps</li><li>Hi-hat clutch (Recommended)</li></ul>",
     "en": "<div><ul><li>Guitar and bass amps</li><li>Hi-hat clutch (Recommended)</li></ul></div>",
     "es": "<ul><li>Guitar and bass amps</li><li>Hi-hat clutch (Recommended)</li></ul>"
-   },
-   "tier": "Lite",
-   "equipment_summary": {
-    "en": "Drumkit + cymbals, PA system, no amps"
    },
    "best_for": {
     "en": "Solo or duo practice"
@@ -5503,7 +5117,7 @@
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "9.00"
+   "amount": "12.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -5511,12 +5125,12 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "9.00"
+   "amount": "12.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "Podcast Standard",
@@ -5525,7 +5139,7 @@
   },
   "price": {
    "currency": "GBP",
-   "amount": "23.50"
+   "amount": "15.00"
   },
   "site": {
    "id": 36,
@@ -5537,137 +5151,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-11T20:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
+    "time": "2027-01-11T21:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T22:00:00+00:00",
+    "time": "2027-01-11T22:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -5681,7 +5295,12 @@
    "pricing_summary": null,
    "recommended_occupancy": null,
    "maintenance_reason": null,
-   "promo_reason": null
+   "promo_reason": {
+    "reason": "Promo",
+    "description": "£40 FOR 3 HOURS / 15% OFF 4+ HOURS",
+    "banner_id": 3,
+    "join_record_id": 900
+   }
   },
   "studio_type": {
    "id": 18,
@@ -5697,18 +5316,18 @@
     "name": "Podcast"
    },
    "required_verification_level": 2,
-   "excluded_equipment": null,
    "tier": "Standard",
    "equipment_summary": {
     "en": "RØDECaster Pro unit, microphones and studio headphones"
    },
+   "excluded_equipment": null,
    "best_for": {
     "en": "Solos, dial-ins, group discussions or interviews"
    }
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "23.50"
+   "amount": "15.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -5716,12 +5335,12 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "23.50"
+   "amount": "15.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "en": "DJ Vinyl"
@@ -5740,137 +5359,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-11T20:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
+    "time": "2027-01-11T21:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T22:00:00+00:00",
+    "time": "2027-01-11T22:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -5905,11 +5524,11 @@
     "name": "DJ"
    },
    "required_verification_level": 2,
-   "excluded_equipment": {},
    "tier": "Vinyl",
    "equipment_summary": {
     "en": "Turntables and Allen & Heath mixer"
    },
+   "excluded_equipment": {},
    "best_for": {
     "en": "Vinyl-only sets"
    }
@@ -5929,7 +5548,7 @@
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "Probe Pro",
@@ -5938,7 +5557,7 @@
   },
   "price": {
    "currency": "GBP",
-   "amount": "12.00"
+   "amount": "17.00"
   },
   "site": {
    "id": 36,
@@ -5950,137 +5569,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T19:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T20:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T21:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T22:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T22:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T23:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T00:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T01:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -6115,14 +5734,14 @@
     "name": "Rehearsal"
    },
    "required_verification_level": 2,
+   "tier": "Pro",
+   "equipment_summary": {
+    "en": "Drumkit (with cymbals), bass and guitar amps"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Hi-hat clutch (Recommended)</li></ul>",
     "en": "<ul><li>Hi-hat clutch (Recommended)</li></ul>",
     "es": "<ul><li>Hi-hat clutch (Recommended)</li></ul>"
-   },
-   "tier": "Pro",
-   "equipment_summary": {
-    "en": "Drumkit (with cymbals), bass and guitar amps"
    },
    "best_for": {
     "en": "Large group practice"
@@ -6130,7 +5749,7 @@
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "12.00"
+   "amount": "17.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -6138,12 +5757,12 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "12.00"
+   "amount": "17.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "Aufnahme Standard",
@@ -6164,137 +5783,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T19:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T20:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T21:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T22:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-02T22:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T23:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T00:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T01:00:00+00:00",
-    "selected": false,
-    "available": false
-   },
-   {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -6329,14 +5948,14 @@
     "name": "Recording"
    },
    "required_verification_level": 2,
+   "tier": "Standard",
+   "equipment_summary": {
+    "en": "Audio interface, midi keyboard, microphone, monitors"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Laptop, Mouse + Keyboard</li><li>USB-C/ USB-A cables</li><li>1/4 inch headphone adaptor</li></ul>",
     "en": "<div><ul><li>Laptop, Mouse + Keyboard</li><li>USB-C/ USB-A cables</li><li>1/4 inch headphone adaptor</li></ul></div>",
     "es": "<ul><li>Laptop, Mouse + Keyboard</li><li>USB-C/ USB-A cables</li><li>1/4 inch headphone adaptor</li></ul>"
-   },
-   "tier": "Standard",
-   "equipment_summary": {
-    "en": "Audio interface, midi keyboard, microphone, monitors"
    },
    "best_for": {
     "en": "Producers and/or songwriters"
@@ -6357,7 +5976,7 @@
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "PROBE LITE",
@@ -6366,7 +5985,7 @@
   },
   "price": {
    "currency": "GBP",
-   "amount": "9.00"
+   "amount": "12.00"
   },
   "site": {
    "id": 36,
@@ -6378,137 +5997,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-11T20:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
+    "time": "2027-01-11T21:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T22:00:00+00:00",
+    "time": "2027-01-11T22:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -6543,14 +6162,14 @@
     "name": "Rehearsal"
    },
    "required_verification_level": 2,
+   "tier": "Lite",
+   "equipment_summary": {
+    "en": "Drumkit + cymbals, PA system, no amps"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Guitar and bass amps</li><li>Hi-hat clutch (Recommended)</li></ul>",
     "en": "<div><ul><li>Guitar and bass amps</li><li>Hi-hat clutch (Recommended)</li></ul></div>",
     "es": "<ul><li>Guitar and bass amps</li><li>Hi-hat clutch (Recommended)</li></ul>"
-   },
-   "tier": "Lite",
-   "equipment_summary": {
-    "en": "Drumkit + cymbals, PA system, no amps"
    },
    "best_for": {
     "en": "Solo or duo practice"
@@ -6558,7 +6177,7 @@
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "9.00"
+   "amount": "12.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -6566,12 +6185,12 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "9.00"
+   "amount": "12.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "Probe Standard",
@@ -6580,7 +6199,7 @@
   },
   "price": {
    "currency": "GBP",
-   "amount": "10.00"
+   "amount": "13.00"
   },
   "site": {
    "id": 36,
@@ -6592,137 +6211,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T12:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T13:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T14:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T15:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
+    "time": "2027-01-11T16:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T17:00:00+00:00",
+    "time": "2027-01-11T17:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T18:00:00+00:00",
+    "time": "2027-01-11T18:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T19:00:00+00:00",
+    "time": "2027-01-11T19:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T20:00:00+00:00",
+    "time": "2027-01-11T20:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T21:00:00+00:00",
+    "time": "2027-01-11T21:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T22:00:00+00:00",
+    "time": "2027-01-11T22:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-12T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -6757,14 +6376,14 @@
     "name": "Rehearsal"
    },
    "required_verification_level": 2,
+   "tier": "Standard",
+   "equipment_summary": {
+    "en": "Drumkit (no cymbals), bass and guitar amps"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Cymbals</li><li>Hi-hat clutch (Recommended)</li></ul>",
     "en": "<div><ul><li>Cymbals</li><li>Hi-hat clutch (Recommended)</li></ul></div>",
     "es": "<ul><li>Cymbals</li><li>Hi-hat clutch (Recommended)</li></ul>"
-   },
-   "tier": "Standard",
-   "equipment_summary": {
-    "en": "Drumkit (no cymbals), bass and guitar amps"
    },
    "best_for": {
     "en": "Small group practice"
@@ -6772,7 +6391,7 @@
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "10.00"
+   "amount": "13.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -6780,12 +6399,12 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "10.00"
+   "amount": "13.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "Podcast Standard",
@@ -6794,7 +6413,7 @@
   },
   "price": {
    "currency": "GBP",
-   "amount": "23.50"
+   "amount": "15.00"
   },
   "site": {
    "id": 36,
@@ -6806,137 +6425,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T08:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T09:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T10:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T11:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T12:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T13:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T14:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T15:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T16:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T17:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T18:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T19:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T20:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T21:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T22:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T13:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T14:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T15:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T16:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T17:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T18:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T19:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T20:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T21:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T22:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-11T23:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-12T00:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-12T01:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -6950,7 +6569,12 @@
    "pricing_summary": null,
    "recommended_occupancy": null,
    "maintenance_reason": null,
-   "promo_reason": null
+   "promo_reason": {
+    "reason": "Promo",
+    "description": "£40 FOR 3 HOURS / 15% OFF 4+ HOURS",
+    "banner_id": 3,
+    "join_record_id": 898
+   }
   },
   "studio_type": {
    "id": 18,
@@ -6966,18 +6590,18 @@
     "name": "Podcast"
    },
    "required_verification_level": 2,
-   "excluded_equipment": null,
    "tier": "Standard",
    "equipment_summary": {
     "en": "RØDECaster Pro unit, microphones and studio headphones"
    },
+   "excluded_equipment": null,
    "best_for": {
     "en": "Solos, dial-ins, group discussions or interviews"
    }
   },
   "first_hour_price": {
    "currency": "GBP",
-   "amount": "23.50"
+   "amount": "15.00"
   },
   "booking_status": {
    "reason": "studio_unavailable",
@@ -6985,12 +6609,12 @@
   },
   "booking_only_price": {
    "currency": "GBP",
-   "amount": "23.50"
+   "amount": "15.00"
   }
  },
  {
   "priority": 100,
-  "start_time": "2026-12-02T03:00:00+00:00",
+  "start_time": "2027-01-11T03:00:00+00:00",
   "duration": 1,
   "display_name": {
    "de": "Aufnahme Pro",
@@ -7011,137 +6635,137 @@
   },
   "slots": [
    {
-    "time": "2026-12-02T00:00:00+00:00",
+    "time": "2027-01-11T00:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T01:00:00+00:00",
+    "time": "2027-01-11T01:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T02:00:00+00:00",
+    "time": "2027-01-11T02:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T03:00:00+00:00",
+    "time": "2027-01-11T03:00:00+00:00",
     "selected": true,
     "available": false
    },
    {
-    "time": "2026-12-02T04:00:00+00:00",
+    "time": "2027-01-11T04:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T05:00:00+00:00",
+    "time": "2027-01-11T05:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T06:00:00+00:00",
+    "time": "2027-01-11T06:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-02T07:00:00+00:00",
+    "time": "2027-01-11T07:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T08:00:00+00:00",
+    "time": "2027-01-11T08:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T09:00:00+00:00",
+    "time": "2027-01-11T09:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T10:00:00+00:00",
+    "time": "2027-01-11T10:00:00+00:00",
     "selected": false,
     "available": true
    },
    {
-    "time": "2026-12-02T11:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T12:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T13:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T14:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T15:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T16:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T17:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T18:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T19:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T20:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T21:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T22:00:00+00:00",
-    "selected": false,
-    "available": true
-   },
-   {
-    "time": "2026-12-02T23:00:00+00:00",
+    "time": "2027-01-11T11:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T00:00:00+00:00",
+    "time": "2027-01-11T12:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T01:00:00+00:00",
+    "time": "2027-01-11T13:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T14:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T15:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T16:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T17:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T18:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T19:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T20:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T21:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T22:00:00+00:00",
+    "selected": false,
+    "available": true
+   },
+   {
+    "time": "2027-01-11T23:00:00+00:00",
     "selected": false,
     "available": false
    },
    {
-    "time": "2026-12-03T02:00:00+00:00",
+    "time": "2027-01-12T00:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-12T01:00:00+00:00",
+    "selected": false,
+    "available": false
+   },
+   {
+    "time": "2027-01-12T02:00:00+00:00",
     "selected": false,
     "available": false
    }
@@ -7176,14 +6800,14 @@
     "name": "Recording"
    },
    "required_verification_level": 2,
+   "tier": "Pro",
+   "equipment_summary": {
+    "en": "All Standard studio equipment, plus a curtained vocal booth"
+   },
    "excluded_equipment": {
     "de": "<ul><li>Laptop, Mouse + Keyboard</li><li>USB-C/ USB-A cables</li><li>1/4 inch headphone adaptor</li></ul>",
     "en": "<div><ul><li>Laptop, Mouse + Keyboard</li><li>USB-C/ USB-A cables</li><li>1/4 inch headphone adaptor</li></ul></div>",
     "es": "<ul><li>Laptop, Mouse + Keyboard</li><li>USB-C/ USB-A cables</li><li>1/4 inch headphone adaptor</li></ul>"
-   },
-   "tier": "Pro",
-   "equipment_summary": {
-    "en": "All Standard studio equipment, plus a curtained vocal booth"
    },
    "best_for": {
     "en": "Producers, songwriters and vocalists"
